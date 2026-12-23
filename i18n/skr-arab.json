@@ -1,8 +1,46 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"drafts": "مسودے",
+	"drafts-desc": "صفحے دے [[Special:Drafts|مسودہ]] ورژن سرور تے سانبھݨ دی صلاحیت رلیندی ہے",
+	"drafts-view": "ViewDraft",
+	"drafts-view-summary": "ایہ خاص صفحہ سارے موجود مسودیاں دی لسٹ ݙکھیندے۔ غیر ورتے مسودے {{PLURAL:$1|$1 ݙینھ}} بعد خودکار سٹ ݙتے ویسن۔",
+	"drafts-view-article": "صفحہ",
+	"drafts-view-existing": "موجود مسودے",
+	"drafts-view-saved": "سانبھیا ڳیا",
+	"drafts-view-discard": "سٹ ݙیو",
+	"drafts-view-nonesaved": "تُہاݙے کول ایں ویلے کُئی مسودہ سانبھیا کائنی۔",
+	"drafts-view-notice": "تُہاݙے کول ایں صفحے کیتے $1 ہے۔",
+	"drafts-view-notice-link": "$1 {{PLURAL:$1|مسودہ|مسودے}}",
+	"drafts-view-warn": "کیا تساں ایں صفحے توں ٻاہر ونڄݨا جاری رکھݨا چاہندے وے؟ اینجھا کرݨ نال، تساں ساریاں غیر سانبھیاں تبدیلیاں ونڄا ݙیسو۔",
+	"drafts-save": "ایہ مسودے دے طور تے سانبھو",
+	"drafts-save-save": "مسودہ سانبھو",
+	"drafts-save-saved": "سانبھیا ڳیا",
+	"drafts-save-saved-no-js": "مسودہ سانبھیا ڳیا۔ ہݨ تساں چاہو تاں مسودہ سودھݨا جاری رکھ سڳدے وے، یا صفحے توں ٻاہر ونڄ سڳدے وے۔",
+	"drafts-save-saving": "سانبھیندے...",
+	"drafts-save-error": "مسودہ سانبھݨ وچ غلطی",
+	"drafts-enable": "سودھ فارم وچ مسودہ سانبھݨ دی سہولت چالو کرو",
+	"prefs-extension-drafts": "مسودے",
+	"tooltip-drafts-save": "مسودے دے طور تے سانبھو",
+	"apierror-mustbeloggedin-save-drafts": "مسودے سانبھݨ کیتے تُہاکوں لاگ ان ہووݨا چاہیدے۔",
+	"apihelp-savedrafts-summary": "مسودہ سانبھو۔",
+	"apihelp-savedrafts-param-id": "مسودے دی ID۔",
+	"apihelp-savedrafts-param-drafttoken": "مسودہ ٹوکن۔",
+	"apihelp-savedrafts-param-title": "مسودہ عنوان۔",
+	"apihelp-savedrafts-param-section": "سودھے ونڄݨ آلے صفحے دے حصے دا اشاریہ۔",
+	"apihelp-savedrafts-param-starttime": "مسودے دا شروع ویلا۔",
+	"apihelp-savedrafts-param-edittime": "مسودے دا سودھ ویلا۔",
+	"apihelp-savedrafts-param-scrolltop": "متن خانے دا scrollTop۔",
+	"apihelp-savedrafts-param-text": "مسودہ متن۔",
+	"apihelp-savedrafts-param-summary": "مسودہ خلاصہ۔",
+	"apihelp-savedrafts-param-minoredit": "بولین جیڑھا ݙکھیندے جو مسودہ نکی سودھ ہے یا کائنی۔",
+	"apierror-mustbeloggedin-load-drafts": "مسودے لوڈ کرݨ کیتے تُہاکوں لاگ ان ہووݨا چاہیدے۔",
+	"apierror-must-be-draft-owner": "تساں ٻیاں ورتن آلیاں دے مسودے لوڈ کائنی کر سڳدے۔",
+	"apierror-no-such-draft": "ݙتی ڳئی مسودہ ID نال کُئی مسودہ کائنی۔",
+	"apihelp-loaddrafts-summary": "پہلے سانبھیا مسودہ لوڈ کرو۔",
 	"apihelp-loaddrafts-param-id": "ڈرافٹ دی آئی ڈی"
 }
